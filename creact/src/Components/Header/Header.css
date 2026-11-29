@@ -1,0 +1,21 @@
+
+
+.heading {
+    margin-top: 0;
+    padding: 0;
+    width: 100%;
+    background-color: rgb(87, 196, 196);
+    height: 2em;
+}
+
+.heading .nv {
+    display: grid;
+    grid-template-columns: 5em 5em 5em;
+    column-gap: 3em;
+    margin-left: 2em;
+}
+
+
+.heading a {
+    margin-top: 5px;
+}

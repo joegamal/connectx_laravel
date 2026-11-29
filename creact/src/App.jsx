@@ -1,11 +1,13 @@
-import CourseCard from './Components/CourseCard'
+import CourseCard from './Components/CourseCard/CourseCard'
 import dummyDataBase from './data/data'
+import Header from './Components/Header/Header'
 import './App.css'
 
 function App() {
 
   return (
     <>
+      <Header/>
       <section className='mainBody'>
 
         {/* <CourseCard>
