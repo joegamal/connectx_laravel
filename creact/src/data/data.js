@@ -11,7 +11,7 @@ const dummyDataBase = [
   { courseName: "UI/UX Design Basics", courseDuration: "6 weeks", coursePrice: 119 },
   { courseName: "TypeScript Deep Dive", courseDuration: "5 weeks", coursePrice: 109 },
   { courseName: "Git & GitHub Essentials", courseDuration: "2 weeks", coursePrice: 49 },
-  { courseName: "Full-Stack Web Development", courseDuration: "16 weeks", coursePrice: 299 }
+//   { courseName: "Full-Stack Web Development", courseDuration: "16 weeks", coursePrice: 299 }
 ];
 
 export default dummyDataBase;
